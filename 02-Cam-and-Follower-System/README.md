@@ -7,7 +7,7 @@ South Dakota State University
 
 Design, modelling and simulation of a cam and follower mechanism for automated material transfer in manufacturing industries.
 
-## ENgineering Objectives ##
+## Engineering Objectives ##
 -Develop a suitable cam profile.
 -Analyze displacement, velocity, acceleration and jerk.
 -Investigate pressure angles and mechanical forces.
