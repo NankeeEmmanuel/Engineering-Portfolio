@@ -12,4 +12,4 @@ Numerical modeling and analysis of transient heat conduction in a cheese block u
 -Predict temperature distribution.
 -Investigate numerical accuracy and stability.
 -Analyze computational efficiency.
-Explore applications in dairy manufacturing
+-Explore applications in dairy manufacturing
