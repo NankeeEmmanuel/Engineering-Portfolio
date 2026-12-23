@@ -8,7 +8,7 @@ South Dakota State University|December 2026
 
 Numerical modeling and analysis of transient heat conduction in a cheese block using the finite difference method and Python.
 
-## ENgineering Objectives ##
+## Engineering Objectives ##
 -Predict temperature distribution.
 -Investigate numerical accuracy and stability.
 -Analyze computational efficiency.
