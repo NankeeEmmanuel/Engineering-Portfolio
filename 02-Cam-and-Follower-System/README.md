@@ -1,4 +1,4 @@
-# Design and Analysis of a Cam-Driven Material Transient Sytem #
+# Design and Analysis of a Cam-Driven Material Transfer Sytem #
 
 **Mechanical Engineering Project**
 South Dakota State University
