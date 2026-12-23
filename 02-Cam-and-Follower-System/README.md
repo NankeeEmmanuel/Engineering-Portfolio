@@ -15,7 +15,7 @@ Design, modelling and simulation of a cam and follower mechanism for automated m
 -Develop a 3D model and motion simulation.
 
 ## Software and Tools
-_SolidWorks 
+-SolidWorks 
 -SolidWorks Motion
 -SolidWorks Simulation
 -Python
