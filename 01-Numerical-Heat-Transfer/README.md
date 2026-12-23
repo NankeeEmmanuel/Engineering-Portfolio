@@ -2,7 +2,7 @@
 
 **Mechanical Engineering Project**
 
-South Dakota State University|December 2026
+South Dakota State University | December 2026
 
 ## Project Overview ##
 
